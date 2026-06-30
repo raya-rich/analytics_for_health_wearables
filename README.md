@@ -109,11 +109,4 @@ Based on the method described in: [CinC 2022 Paper](https://cinc.org/archives/20
 
 **Tools:** `numpy`, `scipy`, `matplotlib`
 
----
 
-## Author
-
-**Richana Rayasim Richi**  
-Student ID: 2510209  
-University of Turku  
-richana.r.richi@utu.fi
